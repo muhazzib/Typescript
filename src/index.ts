@@ -153,13 +153,13 @@
 //     if(typeof weight === 'number') {
 //         return weight * 2.2
 //     };
-    
+
 //     return parseInt(weight) * 2.2
 // }
 
 // console.log(kgToLbs(45))
 
- 
+
 // Example of intersection in TS
 // type Dragable = {
 //     drag: () => void
@@ -231,4 +231,43 @@
 // }
 
 // addNewExpense(expesnse, {})
+
+// Optional Chaining i.e Objects
+// type User = {
+//     address?: {
+//         city?: string
+//     }
+// }
+// const user: User = {
+//     address: {}
+// };
+
+// console.log(user.address?.city?.charAt(0))
+
+
+
+// Optional Chaining i.e Array
+// type User = {
+//     name: string
+// };
+
+// const users: User[] | undefined = [{ name: '22' }]
+
+// console.log(users?.[0]?.name)
+
+
+
+
+// Optional Chaining i.e Method Calls
+type Logger = {
+    log?: (msg: string) => void
+}
+
+const logger: Logger = {
+    log: (msg) => {
+        console.log(msg)
+    }
+}
+
+logger.log?.('Hello World')
 

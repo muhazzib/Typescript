@@ -4,11 +4,10 @@
 // // int age = 10;
 // // age = 'muhazzib'
 Object.defineProperty(exports, "__esModule", { value: true });
-const employee5 = {
-    id: 87234,
-    retire: (date) => {
-        console.log(date);
+const user = {
+    address: {
+        city: 'Karachi'
     }
 };
-console.log(employee5);
+console.log(user);
 //# sourceMappingURL=index.js.map
